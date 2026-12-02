@@ -6,6 +6,7 @@
 **Register No:** 2647218  
 **Domain:** Human Resources (HR) & Workforce Analytics  
 **GitHub Repository:** [github.com/DevanshGupta099/Python-Lab10](https://github.com/DevanshGupta099/Python-Lab10)  
+https://2647218devanshguptalab10.streamlit.app/?db=SQLite&table=employees&view=read
 
 ---
 
